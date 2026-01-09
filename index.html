@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Manual - ClickUp Replica Notebook</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        h2 { margin-top: 2rem; margin-bottom: 1rem; }
+        .feature-card { transition: all 0.2s; }
+        .feature-card:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="max-w-7xl mx-auto flex min-h-screen">
+        
+        <!-- Navigation Sidebar -->
+        <aside class="w-64 bg-white border-r border-gray-200 hidden md:block fixed h-full overflow-y-auto">
+            <div class="p-6">
+                <div class="flex items-center gap-2 mb-8 text-[#7B68EE] font-bold text-xl">
+                    <i data-lucide="book-open" class="w-6 h-6"></i>
+                    <span>User Guide</span>
+                </div>
+                <nav class="space-y-1">
+                    <a href="#introduction" class="block px-3 py-2 text-sm font-medium rounded-md bg-indigo-50 text-indigo-700">Introduction</a>
+                    <a href="#getting-started" class="block px-3 py-2 text-sm font-medium rounded-md text-gray-600 hover:bg-gray-50 hover:text-gray-900">Getting Started</a>
+                    <a href="#sidebar-navigation" class="block px-3 py-2 text-sm font-medium rounded-md text-gray-600 hover:bg-gray-50 hover:text-gray-900">Sidebar & Navigation</a>
+                    <a href="#managing-tasks" class="block px-3 py-2 text-sm font-medium rounded-md text-gray-600 hover:bg-gray-50 hover:text-gray-900">Managing Tasks</a>
+                    <a href="#views" class="block px-3 py-2 text-sm font-medium rounded-md text-gray-600 hover:bg-gray-50 hover:text-gray-900">Using Views</a>
+                    <a href="#documents" class="block px-3 py-2 text-sm font-medium rounded-md text-gray-600 hover:bg-gray-50 hover:text-gray-900">Documents (Docs)</a>
+                    <a href="#troubleshooting" class="block px-3 py-2 text-sm font-medium rounded-md text-gray-600 hover:bg-gray-50 hover:text-gray-900">Notes & Troubleshooting</a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 md:ml-64 p-8 lg:p-12">
+            
+            <!-- Header -->
+            <header class="mb-12 border-b border-gray-200 pb-8">
+                <h1 class="text-4xl font-bold text-gray-900 mb-4">ClickUp Replica Notebook</h1>
+                <p class="text-xl text-gray-500">A comprehensive guide to managing your tasks, docs, and workspace.</p>
+            </header>
+
+            <!-- Section: Introduction -->
+            <section id="introduction" class="mb-16">
+                <h2 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                    <i data-lucide="info" class="text-indigo-500"></i> Introduction
+                </h2>
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 prose max-w-none text-gray-600">
+                    <p>
+                        Welcome to the ClickUp Replica Notebook. This application allows you to organize your work into <strong>Spaces</strong>, manage items in <strong>Lists</strong>, and write comprehensive notes in <strong>Docs</strong>. It features a modern, responsive interface designed for productivity.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Section: Getting Started -->
+            <section id="getting-started" class="mb-16">
+                <h2 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                    <i data-lucide="play-circle" class="text-indigo-500"></i> Getting Started
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-lg border border-gray-200 feature-card">
+                        <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 mb-4">
+                            <i data-lucide="layout" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Workspace Layout</h3>
+                        <p class="text-sm text-gray-600">
+                            The app is divided into three main areas:
+                            <ul class="list-disc ml-5 mt-2 space-y-1">
+                                <li><strong>Sidebar (Left):</strong> Navigation between Spaces and Lists.</li>
+                                <li><strong>Header (Top):</strong> Breadcrumbs, user profile, and global actions.</li>
+                                <li><strong>Main View (Center):</strong> Where you manage tasks or edit docs.</li>
+                            </ul>
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg border border-gray-200 feature-card">
+                        <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center text-green-600 mb-4">
+                            <i data-lucide="mouse-pointer" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Interactivity</h3>
+                        <p class="text-sm text-gray-600">
+                            The interface is fully interactive. You can click spaces to expand them, select lists to view tasks, and type directly into the "New Task" input to create items instantly.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Sidebar Navigation -->
+            <section id="sidebar-navigation" class="mb-16">
+                <h2 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                    <i data-lucide="sidebar" class="text-indigo-500"></i> Sidebar & Navigation
+                </h2>
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                    <div class="p-6 border-b border-gray-100">
+                        <h3 class="font-semibold text-lg mb-4">Navigating Spaces</h3>
+                        <p class="text-gray-600 mb-4">
+                            Your work is organized into <strong>Spaces</strong> (e.g., Engineering, Marketing). 
+                        </p>
+                        <ol class="list-decimal ml-5 space-y-2 text-gray-700">
+                            <li>Click the arrow (<i data-lucide="chevron-right" class="inline w-3 h-3"></i>) next to a Space name to expand or collapse it.</li>
+                            <li>Inside a Space, click on a <strong>List</strong> item to view its tasks.</li>
+                            <li>Click on a <strong>Doc</strong> item to open the document editor.</li>
+                        </ol>
+                    </div>
+                    <div class="p-6 bg-gray-50">
+                        <h3 class="font-semibold text-lg mb-2">Collapsing the Sidebar</h3>
+                        <p class="text-sm text-gray-600">
+                            Need more screen real estate? Click the menu icon (<i data-lucide="menu" class="inline w-3 h-3"></i>) at the bottom left of the sidebar to collapse it into a mini-sidebar. Click it again to expand.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Managing Tasks -->
+            <section id="managing-tasks" class="mb-16">
+                <h2 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                    <i data-lucide="check-square" class="text-indigo-500"></i> Managing Tasks
+                </h2>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-lg border border-gray-200">
+                        <h3 class="font-bold text-lg mb-2 text-indigo-600">Creating a Task</h3>
+                        <p class="text-gray-600">
+                            Navigate to any <strong>List View</strong>. Scroll to the bottom of the list where you see the input field labeled <em>"New Task..."</em>.
+                            <br><br>
+                            Type your task name and press <strong>Enter</strong>. The task will be added immediately with a status of "To Do".
+                        </p>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="bg-white p-4 rounded border border-gray-200">
+                            <h4 class="font-bold text-gray-800 mb-2">Status</h4>
+                            <p class="text-sm text-gray-600">Tasks have badges indicating progress: To Do (Gray), In Progress (Blue), Done (Green).</p>
+                        </div>
+                        <div class="bg-white p-4 rounded border border-gray-200">
+                            <h4 class="font-bold text-gray-800 mb-2">Priority</h4>
+                            <p class="text-sm text-gray-600">Visual flags indicate urgency: High (Red), Medium (Yellow), Low (Blue), None (Gray).</p>
+                        </div>
+                        <div class="bg-white p-4 rounded border border-gray-200">
+                            <h4 class="font-bold text-gray-800 mb-2">Assignees</h4>
+                            <p class="text-sm text-gray-600">Circular avatars show who is working on a task.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Views -->
+            <section id="views" class="mb-16">
+                <h2 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                    <i data-lucide="layers" class="text-indigo-500"></i> Using Views
+                </h2>
+                <p class="text-gray-600 mb-6">Switch between different visualizations of your work using the tabs at the top of the main content area.</p>
+                
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="flex items-start gap-4">
+                        <div class="p-3 bg-white border border-gray-200 rounded-lg shadow-sm min-w-[300px]">
+                            <div class="flex items-center text-indigo-600 font-bold mb-2">
+                                <i data-lucide="list" class="w-4 h-4 mr-2"></i> List View
+                            </div>
+                            <div class="space-y-2">
+                                <div class="h-2 bg-gray-200 rounded w-3/4"></div>
+                                <div class="h-2 bg-gray-200 rounded w-full"></div>
+                                <div class="h-2 bg-gray-200 rounded w-1/2"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">List View</h3>
+                            <p class="text-sm text-gray-600 mt-1">The default view. Displays tasks in a structured table row format. Best for seeing details like Due Date, Priority, and Assignee at a glance.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="p-3 bg-white border border-gray-200 rounded-lg shadow-sm min-w-[300px] flex gap-2">
+                            <div class="w-1/3 bg-gray-50 rounded h-16 border border-gray-100"></div>
+                            <div class="w-1/3 bg-gray-50 rounded h-16 border border-gray-100"></div>
+                            <div class="w-1/3 bg-gray-50 rounded h-16 border border-gray-100"></div>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-lg">Board View</h3>
+                            <p class="text-sm text-gray-600 mt-1">A Kanban-style board. Tasks are displayed as cards organized in vertical columns by Status. Useful for visualizing workflow and moving tasks through stages.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Documents -->
+            <section id="documents" class="mb-16">
+                <h2 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                    <i data-lucide="file-text" class="text-indigo-500"></i> Documents (Docs)
+                </h2>
+                <div class="bg-gradient-to-r from-pink-50 to-purple-50 p-6 rounded-lg border border-pink-100">
+                    <h3 class="font-bold text-lg text-gray-900 mb-2">The Digital Notebook Experience</h3>
+                    <p class="text-gray-700 mb-4">
+                        When you select a document (e.g., "Architecture Notes") from the sidebar, the main view transforms into a document editor.
+                    </p>
+                    <ul class="list-disc ml-5 space-y-2 text-sm text-gray-600">
+                        <li><strong>Rich Text:</strong> The content area is editable. You can click and type anywhere.</li>
+                        <li><strong>Formatting:</strong> A toolbar at the top provides formatting options like Bold, Italic, Underline, and Headings.</li>
+                        <li><strong>Integration:</strong> Docs live right alongside your Task lists in the sidebar hierarchy.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Section: Troubleshooting -->
+            <section id="troubleshooting" class="mb-16">
+                <h2 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                    <i data-lucide="alert-circle" class="text-indigo-500"></i> Notes & Troubleshooting
+                </h2>
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4">
+                    <div class="flex">
+                        <div class="ml-3">
+                            <p class="text-sm text-yellow-700">
+                                <strong>Data Persistence:</strong> <br>
+                                This application is a client-side replica. Any tasks you add or text you write in documents <strong>will not be saved</strong> if you refresh the page or close the browser window.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <footer class="text-center text-gray-400 text-sm mt-20 pb-10 border-t border-gray-200 pt-10">
+                &copy; 2026 ClickUp Replica User Manual
+            </footer>
+
+        </main>
+    </div>
+
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
